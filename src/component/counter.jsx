@@ -6,8 +6,11 @@ function counter() {
     setCnt(x=>x+1)
   }
   return (<>
-      <h4 className="text-2xl"> Counter = {cnt}</h4>
-       <button onClick={addOne}> add 1</button> 
+    <h4 className="text-2xl"> Counter = {cnt}</h4>
+    <div className="flex justify-center">
+
+       <button onClick={addOne} > add 1</button> 
+    </div>
   </>
   )
 }
