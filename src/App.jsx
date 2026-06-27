@@ -9,7 +9,15 @@ function App() {
 
   return (
     <>
-      <h3> is the preflight works here? </h3>
+      <div className="mx-auto max-w-xl">
+        <h2 className="text-2xl text-center">
+          this is the second header
+        </h2>
+        <p>
+          and this is sandwitched between mx-auto , and appropriately centered in the location of main page
+
+        </p>
+      </div>
     </>
   );
 }
