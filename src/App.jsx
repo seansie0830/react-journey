@@ -18,7 +18,7 @@ function App() {
           and this is sandwitched between mx-auto , and appropriately centered in the location of main page
 
         </p>
-        <p className="mb-5"> the following is the ultility component</p>
+        <p className="mb-5"> the following is the ultility component , add the useEffect if x mod 13 == 0 , an alert occurs.</p>
         <Counter></Counter>
       </div>
     </>
