@@ -10,7 +10,7 @@ function counter(ifAlert) {
     if (cnt > 0 && cnt % 13 == 0) {
       alert("Effect triggered");
     }
-  }, cnt);
+  }, [cnt]);
   return (<>
     <h4 className="text-2xl"> Counter = {cnt}</h4>
     <div className="flex justify-center">
