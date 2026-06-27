@@ -7,7 +7,7 @@ function counter(ifAlert) {
     setCnt(x=>x+1)
   }
   useEffect(() => {
-    if (cnt > 0 && cnt % 13 == 0) {
+    if (cnt > 0 && cnt % 13 == 0 && ifAlert) {
       alert("Effect triggered");
     }
   }, [cnt]);
