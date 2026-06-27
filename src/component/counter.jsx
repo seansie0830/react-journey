@@ -7,7 +7,7 @@ function counter() {
   }
   return (<>
       <h4 className="text-2xl"> Counter = {cnt}</h4>
-       <button onClick={addOne()}> add 1</button> 
+       <button onClick={addOne}> add 1</button> 
   </>
   )
 }
