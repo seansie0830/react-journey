@@ -1,7 +1,7 @@
 import "@/index.css";
 import { useEffect } from "react";
 import { useState } from "react";
-function counter(ifAlert) { 
+function counter({ ifAlert }) { 
   const [cnt, setCnt] = useState(0);
   const addOne = () => { 
     setCnt(x=>x+1)
