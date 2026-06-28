@@ -3,12 +3,13 @@ import { BrowserRouter , Route ,Routes } from "react-router";
 import "@/App.css";
 import First from "@/views/First";
 import Navbar from "@/component/navbar";
-
+import { Toaster } from "./component/ui/sonner";
 
 function App() {
 
   return (
     <>
+      <Toaster/>
       <BrowserRouter>
         <Navbar></Navbar>
         <Routes>

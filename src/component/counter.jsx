@@ -2,6 +2,8 @@ import "@/index.css";
 import { useEffect } from "react";
 import { useState } from "react";
 import { Button } from "@/component/ui/button"
+import { toast } from "sonner";
+
 function counter({ ifAlert }) { 
   const [cnt, setCnt] = useState(0);
   const addOne = () => { 
@@ -9,7 +11,7 @@ function counter({ ifAlert }) {
   }
   useEffect(() => {
     if (cnt > 0 && cnt % 13 == 0 && ifAlert) {
-      alert("Effect triggered");
+      toast(`Effect triggered when x = ${cnt}`);
     }
   }, [cnt]);
   return (<>
