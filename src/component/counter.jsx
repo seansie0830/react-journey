@@ -1,6 +1,7 @@
 import "@/index.css";
 import { useEffect } from "react";
 import { useState } from "react";
+import { Button } from "@/component/ui/button"
 function counter({ ifAlert }) { 
   const [cnt, setCnt] = useState(0);
   const addOne = () => { 
@@ -15,7 +16,7 @@ function counter({ ifAlert }) {
     <h4 className="text-2xl"> Counter = {cnt}</h4>
     <div className="flex justify-center">
 
-      <button onClick={addOne} > add 1</button>
+      <Button onClick={addOne} > add 1</Button>
     </div>
   </>
   );

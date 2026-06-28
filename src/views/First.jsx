@@ -1,7 +1,5 @@
 import { useState } from "react";
-import reactLogo from "@/assets/react.svg";
-import viteLogo from "@/assets/vite.svg";
-import heroImg from "@/assets/hero.png";
+import { Button } from "@/component/ui/button";
 import Counter from '@/component/Counter.jsx' 
 import "@/App.css";
 
@@ -23,8 +21,11 @@ function First() {
         </p>
         <p className="mb-5"> the following is the ultility component , add the useEffect if x mod 13 == 0 , an alert occurs.</p>
         <Counter ifAlert= {isAlert}></Counter>
-        <p className="my-8 text-3xl"> control area , current state { (isAlert? "Enable" : "Disable")}</p>
-        <button onClick={flipState}>flip </button>
+        <p className="my-8 text-3xl"> control area , current state {(isAlert ? "Enable" : "Disable")}</p>
+        <div className="flex justify-center">
+          <Button onClick={flipState} size="lg" variant="ghost">flip the State </Button>
+          
+        </div>
         
       </div>
     </>
