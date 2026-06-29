@@ -12,14 +12,14 @@ function First() {
   return (
     <>
       <div className="mx-auto max-w-xl">
-        <h2 className="text-2xl text-center">
+        <h2 className="text-2xl text-center my-4">
           this is the second header
         </h2>
-        <p>
+        <p className="mb-6">
           and this is sandwitched between mx-auto , and appropriately centered in the location of main page
 
         </p>
-        <p className="mb-5"> the following is the ultility component , add the useEffect if x mod 13 == 0 , an alert occurs.</p>
+       
         <Counter ifAlert= {isAlert}></Counter>
         <p className="my-8 text-3xl"> control area , current state {(isAlert ? "Enable" : "Disable")}</p>
         <div className="flex justify-center">
