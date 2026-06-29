@@ -9,6 +9,8 @@ import {
   TableRow,
 } from "@/component/ui/table"
 import Curd from "@/views/Curd"
+import { Pencil , Trash } from "lucide-react"
+import { Button  } from "@/component/ui/button"
 
 const invoices = [
   {
@@ -75,14 +77,22 @@ export function CurdTable() {
             <TableCell>{invoice.paymentStatus}</TableCell>
             <TableCell>{invoice.paymentMethod}</TableCell>
             <TableCell className="text-right">{invoice.totalAmount}</TableCell>
-            <TableCell className="text-right"></TableCell>
+            <TableCell className="justify-end flex gap-1.5">
+              <Button size='icon' variant="outline">
+                <Pencil />
+              </Button>
+              <Button size='icon' variant="destructive">
+                <Trash />
+              </Button>
+            </TableCell>
           </TableRow>
         ))}
       </TableBody>
       <TableFooter>
         <TableRow>
-          <TableCell colSpan={4}>Total</TableCell>
+          <TableCell colSpan={3}>Total</TableCell>
           <TableCell className="text-right">$2,500.00</TableCell>
+          <TableCell className="text-right"></TableCell>
         </TableRow>
       </TableFooter>
     </Table>
